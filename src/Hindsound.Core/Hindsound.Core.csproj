@@ -32,7 +32,7 @@
 
   <ItemGroup>
     <!-- NAudio.Core only: NAudio.Wasapi is the Windows capture, used by the Hindsound project alone. -->
-    <PackageReference Include="NAudio.Core" Version="3.3.0" />
+    <PackageReference Include="NAudio.Core" Version="3.4.0" />
     <PackageReference Include="NAudio.Lame" Version="$(LameVersion)" />
   </ItemGroup>
 
